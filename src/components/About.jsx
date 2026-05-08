@@ -45,9 +45,9 @@ const About = () => {
     >
       {/* ── Atmospheric blobs ── */}
       <motion.div
-        style={{ y: bgY }}
         className="absolute top-[-80px] right-[-60px] w-[600px] h-[600px] rounded-full pointer-events-none z-0"
         style={{
+          y: bgY,
           background:
             "radial-gradient(circle, rgba(153,27,27,0.08) 0%, transparent 70%)",
         }}
